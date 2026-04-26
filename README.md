@@ -45,7 +45,7 @@ The app follows a **layered BLoC architecture** with a one-way data flow:
 
 ### BLoC component checklist
 
-The assignment asks for a "correct implementation of all the required components
+The "correct implementation of all the required components
 of BLoC". Each one lives in its own file:
 
 | Component | File | Purpose |
@@ -220,7 +220,7 @@ zero issues.
 
 | Package | Why |
 |---|---|
-| `flutter_bloc` | Required by the assignment. State management. |
+| `flutter_bloc` | State management. |
 | `bloc` | Underlying primitives. |
 | `equatable` | Value equality for events, states, and models. |
 | `bloc_test` | Concise bloc unit tests. |
