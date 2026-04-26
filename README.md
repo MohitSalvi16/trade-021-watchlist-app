@@ -1,8 +1,7 @@
 # 021 Trade — Watchlist (Flutter + BLoC)
 
 A Flutter implementation of the watchlist screen from the 021 Trade trading
-application, built as the assignment for Diamond Hands LLP. The focus is on a
-clean BLoC architecture, faithful UI, type-safe models, and a reusable widget
+application. The focus is on a clean BLoC architecture, faithful UI, type-safe models, and a reusable widget
 library.
 
 The headline feature is **swapping the position of stocks in a watchlist** via
